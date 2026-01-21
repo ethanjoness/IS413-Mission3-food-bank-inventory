@@ -1,0 +1,14 @@
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/bin/Debug/net10.0/Mission3
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/bin/Debug/net10.0/Mission3.deps.json
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/bin/Debug/net10.0/Mission3.runtimeconfig.json
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/bin/Debug/net10.0/Mission3.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/bin/Debug/net10.0/Mission3.pdb
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.AssemblyInfoInputs.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.AssemblyInfo.cs
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.csproj.CoreCompileInputs.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/refint/Mission3.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.pdb
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/Mission3.genruntimeconfig.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/Mission3/obj/Debug/net10.0/ref/Mission3.dll
